@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pov-verify-kr-102487569.vercel.app/sitemap.xml
