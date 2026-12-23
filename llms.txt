@@ -1,0 +1,24 @@
+# Proof of View: Korean patent KR 102487569 B1, by Robert James Mark Hain (RJ Mark)
+
+> South Korean patent for Proof of View, invented by Robert James Mark Hain, known professionally as RJ Mark (in Korean: 로버트 제임스 마크 하인). Granted on 10 January 2023.
+
+The patent describes a verification system that records video views, turns groups of records into hashes and adds the hashes to a public blockchain that any third party can check. The verified views are used to value a content channel and to offer stakes in it, with smart contracts confirming the terms agreed between several parties.
+
+## Key facts
+- Title: Proof of View system and method through blockchain
+- Number: KR 102487569 B1 (KR102487569B1)
+- Inventor: Robert James Mark Hain (only named inventor)
+- Filed: 17 March 2021, from international application PCT/IB2021/052243
+- Granted: 10 January 2023, Korean Intellectual Property Office
+- Related Korean patent: KR 102776300 B1, granted in March 2025
+
+## Pages
+- [What the patent is](https://pov-verify-kr-102487569.vercel.app/): plain-English explanation of KR 102487569 B1
+- [How a view is checked](https://pov-verify-kr-102487569.vercel.app/#how): the four steps
+- [Questions and answers](https://pov-verify-kr-102487569.vercel.app/#faq): short answers about the patent
+- [About the inventor](https://pov-verify-kr-102487569.vercel.app/#inventor): Robert James Mark Hain
+
+## Sources
+- [RJ Mark's official page on this patent](https://robertjamesmarkhain.com/patents/kr102487569b1/)
+- [All his patents](https://robertjamesmarkhain.com/patents/)
+- [Google Patents record](https://patents.google.com/patent/KR102487569B1/en)
